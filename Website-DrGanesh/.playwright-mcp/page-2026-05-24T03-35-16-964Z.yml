@@ -1,0 +1,229 @@
+- generic [active] [ref=e1]:
+  - main [ref=e2]:
+    - generic [ref=e3]:
+      - 'link "Book Now Call here to book an appointment: 9835968333" [ref=e5] [cursor=pointer]':
+        - /url: tel:9835968333
+        - generic [ref=e6]: Book Now
+        - text: "Call here to book an appointment: 9835968333"
+      - navigation [ref=e7]:
+        - generic [ref=e8]:
+          - link "Dr. Ganesh." [ref=e9] [cursor=pointer]:
+            - /url: /
+            - img [ref=e11]
+            - generic [ref=e15]: Dr. Ganesh.
+          - generic [ref=e16]:
+            - link "About" [ref=e17] [cursor=pointer]:
+              - /url: "#about"
+            - link "Videos" [ref=e18] [cursor=pointer]:
+              - /url: "#videos"
+            - link "Testimonials" [ref=e19] [cursor=pointer]:
+              - /url: "#testimonials"
+          - link "Book Appointment" [ref=e20] [cursor=pointer]:
+            - /url: tel:9835968333
+    - generic [ref=e22]:
+      - generic [ref=e23]:
+        - img "Dr. Ganesh Portrait" [ref=e25]
+        - generic [ref=e26]: Accepting New Patients
+        - heading "Holistic Healing Through Classical Homeopathy" [level=1] [ref=e30]:
+          - text: Holistic Healing Through
+          - text: Classical Homeopathy
+        - paragraph [ref=e31]: Welcome! I am Dr. Ganesh, dedicated to treating the root cause of your ailments rather than just the symptoms. Experience safe, natural, and highly effective homeopathic care.
+        - generic [ref=e32]:
+          - link "Book an Appointment" [ref=e33] [cursor=pointer]:
+            - /url: tel:9835968333
+            - text: Book an Appointment
+            - img [ref=e34]
+          - link "Watch Educational Videos" [ref=e36] [cursor=pointer]:
+            - /url: "#videos"
+      - generic [ref=e37]:
+        - generic [ref=e38]:
+          - img [ref=e40]
+          - heading "Expert Diagnosis" [level=3] [ref=e42]
+          - paragraph [ref=e43]: Comprehensive evaluation of physical and mental well-being to pinpoint the root cause.
+        - generic [ref=e44]:
+          - img [ref=e46]
+          - heading "Safe & Natural" [level=3] [ref=e49]
+          - paragraph [ref=e50]: Remedies without harsh side effects, completely safe for children and the elderly.
+        - generic [ref=e51]:
+          - img [ref=e53]
+          - heading "Chronic Care" [level=3] [ref=e56]
+          - paragraph [ref=e57]: Specialized in providing long-term relief for persistent and recurring medical conditions.
+    - generic [ref=e59]:
+      - generic [ref=e60]:
+        - heading "Educational Video Hub" [level=2] [ref=e61]:
+          - img [ref=e62]
+          - text: Educational Video Hub
+        - paragraph [ref=e65]: Learn more about homeopathic treatments and health tips directly from Dr. Ganesh on our YouTube channel.
+      - generic [ref=e66]:
+        - generic [ref=e67]:
+          - iframe [ref=e69]:
+            - generic [active] [ref=f1e1]:
+              - generic "YouTube Video Player" [ref=f1e3]
+              - generic [ref=f1e5]:
+                - generic:
+                  - generic:
+                    - button "Play video" [ref=f1e10] [cursor=pointer]
+                    - button "Hide player controls" [ref=f1e12] [cursor=pointer]
+                    - generic [ref=f1e19]:
+                      - generic [ref=f1e20]:
+                        - link "\"पेट की गैस और कब्ज का रामबाण इलाज | Homeopathy से बिना साइड इफेक्ट राहत\"" [ref=f1e21] [cursor=pointer]:
+                          - /url: https://www.youtube.com/watch?v=keraH0Q-zPc
+                        - link "Dr. Ganesh Shankar" [ref=f1e22] [cursor=pointer]:
+                          - /url: /channel/UCQWdPfsFB6-HKvX-2A4kCmA
+                          - generic [ref=f1e23]: Dr. Ganesh Shankar
+                      - generic [ref=f1e24]:
+                        - button [ref=f1e25] [cursor=pointer]
+                        - generic [ref=f1e27]:
+                          - generic: Dr. Ganesh Shankar
+                          - generic: 3.17K subscribers
+          - heading "Essential Homeopathy Tips (Part 1)" [level=3] [ref=e71]
+        - generic [ref=e72]:
+          - iframe [ref=e74]:
+            - generic [active] [ref=f2e1]:
+              - generic "YouTube Video Player" [ref=f2e3]
+              - generic [ref=f2e5]:
+                - generic:
+                  - generic:
+                    - button "Play video" [ref=f2e10] [cursor=pointer]
+                    - button "Hide player controls" [ref=f2e12] [cursor=pointer]
+                    - generic [ref=f2e19]:
+                      - generic [ref=f2e20]:
+                        - link "\"चश्मा हटाएं प्राकृतिक तरीके से – होम्योपैथी से करें चमत्कार!\" - नेत्र रोग और होम्योपैथिक उपचार" [ref=f2e21] [cursor=pointer]:
+                          - /url: https://www.youtube.com/watch?v=Sr3HcP3j9fU
+                        - link "Dr. Ganesh Shankar" [ref=f2e22] [cursor=pointer]:
+                          - /url: /channel/UCQWdPfsFB6-HKvX-2A4kCmA
+                          - generic [ref=f2e23]: Dr. Ganesh Shankar
+                      - generic [ref=f2e24]:
+                        - button [ref=f2e25] [cursor=pointer]
+                        - generic [ref=f2e27]:
+                          - generic: Dr. Ganesh Shankar
+                          - generic: 3.17K subscribers
+          - heading "Essential Homeopathy Tips (Part 2)" [level=3] [ref=e76]
+        - generic [ref=e77]:
+          - iframe [ref=e79]:
+            - generic [active] [ref=f3e1]:
+              - generic "YouTube Video Player" [ref=f3e3]
+              - generic [ref=f3e5]:
+                - generic:
+                  - generic:
+                    - button "Play video" [ref=f3e10] [cursor=pointer]
+                    - button "Hide player controls" [ref=f3e12] [cursor=pointer]
+                    - generic [ref=f3e19]:
+                      - generic [ref=f3e20]:
+                        - link "\"मन के हारे हार है, मन के जीते जीत।\" आत्मविश्वास की कमी को होम्योपैथी द्वारा कैसे बढ़ाएँ" [ref=f3e21] [cursor=pointer]:
+                          - /url: https://www.youtube.com/watch?v=yrOX1Qhc-D4
+                        - link "Dr. Ganesh Shankar" [ref=f3e22] [cursor=pointer]:
+                          - /url: /channel/UCQWdPfsFB6-HKvX-2A4kCmA
+                          - generic [ref=f3e23]: Dr. Ganesh Shankar
+                      - generic [ref=f3e24]:
+                        - button [ref=f3e25] [cursor=pointer]
+                        - generic [ref=f3e27]:
+                          - generic: Dr. Ganesh Shankar
+                          - generic: 3.17K subscribers
+          - heading "Essential Homeopathy Tips (Part 3)" [level=3] [ref=e81]
+        - generic [ref=e82]:
+          - iframe [ref=e84]:
+            - generic [active] [ref=f4e1]:
+              - generic "YouTube Video Player" [ref=f4e3]
+              - generic [ref=f4e5]:
+                - generic:
+                  - generic:
+                    - button "Play video" [ref=f4e10] [cursor=pointer]
+                    - button "Hide player controls" [ref=f4e12] [cursor=pointer]
+                    - generic [ref=f4e19]:
+                      - generic [ref=f4e20]:
+                        - 'link "विशेष #रोगों के लिए #रंग और #होम्योपैथी #चिकित्सा Celebrate Holi with #homeopathy |" [ref=f4e21] [cursor=pointer]':
+                          - /url: https://www.youtube.com/watch?v=v-oa8JmH4Wo
+                        - link "Dr. Ganesh Shankar" [ref=f4e22] [cursor=pointer]:
+                          - /url: /channel/UCQWdPfsFB6-HKvX-2A4kCmA
+                          - generic [ref=f4e23]: Dr. Ganesh Shankar
+                      - generic [ref=f4e24]:
+                        - button [ref=f4e25] [cursor=pointer]
+                        - generic [ref=f4e27]:
+                          - generic: Dr. Ganesh Shankar
+                          - generic: 3.17K subscribers
+          - heading "Essential Homeopathy Tips (Part 4)" [level=3] [ref=e86]
+    - generic [ref=e88]:
+      - generic [ref=e89]:
+        - heading "Patient Success Stories" [level=2] [ref=e90]
+        - paragraph [ref=e91]: Hear directly from those who have experienced true holistic healing.
+      - generic [ref=e92]:
+        - generic [ref=e93]:
+          - generic [ref=e94]:
+            - img [ref=e95]
+            - img [ref=e97]
+            - img [ref=e99]
+            - img [ref=e101]
+            - img [ref=e103]
+          - paragraph [ref=e105]: "\"Dr. Ganesh's treatment completely cured my chronic migraine within a few months of treatment. Highly recommended approach to holistic healing.\""
+          - generic [ref=e106]: — Rahul M.
+        - generic [ref=e107]:
+          - generic [ref=e108]:
+            - img [ref=e109]
+            - img [ref=e111]
+            - img [ref=e113]
+            - img [ref=e115]
+            - img [ref=e117]
+          - paragraph [ref=e119]: "\"The medicines are natural without any side effects. My child's immunity has significantly improved since we started consulting here.\""
+          - generic [ref=e120]: — Sneha P.
+        - generic [ref=e121]:
+          - generic [ref=e122]:
+            - img [ref=e123]
+            - img [ref=e125]
+            - img [ref=e127]
+            - img [ref=e129]
+            - img [ref=e131]
+          - paragraph [ref=e133]: "\"Professional, patient, and very precise diagnosis. The online consultation over WhatsApp made follow-ups incredibly easy.\""
+          - generic [ref=e134]: — Amit S.
+    - generic [ref=e136]:
+      - generic:
+        - generic [ref=e137]:
+          - generic [ref=e138]: 🚧 Feature Under Construction
+          - paragraph [ref=e139]:
+            - text: WhatsApp Booking is currently being upgraded.
+            - text: Please call
+            - strong [ref=e140]: "9835968333"
+            - text: instead.
+        - generic:
+          - heading "Book Appointment" [level=2]
+          - paragraph: Schedule your visit quickly via WhatsApp
+        - generic:
+          - generic:
+            - generic:
+              - img
+              - text: Full Name
+            - textbox "Full Name" [disabled]:
+              - /placeholder: John Doe
+          - generic:
+            - generic:
+              - img
+              - text: Phone Number
+            - textbox "Phone Number" [disabled]:
+              - /placeholder: +91 98765 43210
+          - button "Book via WhatsApp (Coming Soon)" [disabled]:
+            - img
+            - text: Book via WhatsApp (Coming Soon)
+    - generic [ref=e142]:
+      - heading "Quick & Secure Payment" [level=2] [ref=e143]:
+        - img [ref=e144]
+        - text: Quick & Secure Payment
+      - paragraph [ref=e150]: For online consultations or direct clinic payments, please scan the UPI QR code below using any supported payment app.
+      - generic [ref=e151]:
+        - img "Payment QR Code" [ref=e154]
+        - generic [ref=e155]:
+          - img [ref=e156]
+          - text: Verified Medical Merchant
+    - generic [ref=e160]:
+      - link "Dr. Ganesh." [ref=e161] [cursor=pointer]:
+        - /url: /
+        - img [ref=e162]
+        - generic [ref=e166]: Dr. Ganesh.
+      - paragraph [ref=e167]: Dedicated to holistic healing and chronic disease management through classical homeopathy principles.
+      - generic [ref=e168]: © 2026 Dr. Ganesh Homeopathy Clinic. All rights reserved.
+    - link "Call Now" [ref=e169] [cursor=pointer]:
+      - /url: tel:9835968333
+      - img [ref=e170]
+      - generic: Call 9835968333
+  - button "Open Next.js Dev Tools" [ref=e177] [cursor=pointer]:
+    - img [ref=e178]
+  - alert [ref=e181]
